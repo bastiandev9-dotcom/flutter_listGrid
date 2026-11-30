@@ -48,7 +48,7 @@ final List<Movie> dummyMovies = [
     genre: 'Drama',
     year: 1994,
     rating: 9.3,
-    posterPath: 'assets/images/shawshank_redemption.jpg',
+    posterPath: 'assets/images/shawshank.jpg',
     gradientColors: [Color(0xFF1A2980), Color(0xFF26D0CE)],
   ),
   Movie(
@@ -64,7 +64,7 @@ final List<Movie> dummyMovies = [
     genre: 'Romance',
     year: 2018,
     rating: 7.4,
-    posterPath: 'assets/images/dilan_1990.jpg',
+    posterPath: 'assets/images/dilan.jpg',
     gradientColors: [Color(0xFFAA076B), Color(0xFF61045F)],
   ),
 ];
